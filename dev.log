@@ -1,0 +1,63 @@
+
+> prept@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.9:3000
+- Environments: .env
+✓ Ready in 1412ms
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+
+Clerk: Clock skew detected. This usually means that your system clock is inaccurate. Clerk will attempt to account for the clock skew in development.
+
+To resolve this issue, make sure your system's clock is set to the correct time (e.g. turn off and on automatic time synchronization).
+
+---
+
+JWT issued at date claim (iat) is in the future. Issued at date: Wed, 15 Jul 2026 11:32:55 GMT; Current date: Wed, 15 Jul 2026 11:32:45 GMT; (reason=token-iat-in-the-future, token-carrier=cookie)
+Clerk: Clock skew detected. This usually means that your system clock is inaccurate. Clerk will attempt to account for the clock skew in development.
+
+To resolve this issue, make sure your system's clock is set to the correct time (e.g. turn off and on automatic time synchronization).
+
+---
+
+JWT issued at date claim (iat) is in the future. Issued at date: Wed, 15 Jul 2026 11:32:55 GMT; Current date: Wed, 15 Jul 2026 11:32:45 GMT; (reason=token-iat-in-the-future, token-carrier=cookie)
+Attention: Clerk collects telemetry data from its SDKs when connected to development instances.
+The data collected is used to inform Clerk's product roadmap.
+To learn more, including how to opt-out from the telemetry program, visit: https://clerk.com/docs/telemetry.
+
+ GET / 200 in 6.6s (next.js: 3.3s, proxy.ts: 35ms, application-code: 3.2s)
+Clerk: Clock skew detected. This usually means that your system clock is inaccurate. Clerk will attempt to account for the clock skew in development.
+
+To resolve this issue, make sure your system's clock is set to the correct time (e.g. turn off and on automatic time synchronization).
+
+---
+
+JWT issued at date claim (iat) is in the future. Issued at date: Wed, 15 Jul 2026 11:32:56 GMT; Current date: Wed, 15 Jul 2026 11:32:50 GMT; (reason=token-iat-in-the-future, token-carrier=cookie)
+ GET / 200 in 6.2s (next.js: 3.4s, proxy.ts: 18ms, application-code: 2.8s)
+Clerk: Clock skew detected. This usually means that your system clock is inaccurate. Clerk will attempt to account for the clock skew in development.
+
+To resolve this issue, make sure your system's clock is set to the correct time (e.g. turn off and on automatic time synchronization).
+
+---
+
+JWT issued at date claim (iat) is in the future. Issued at date: Wed, 15 Jul 2026 11:33:01 GMT; Current date: Wed, 15 Jul 2026 11:32:51 GMT; (reason=token-iat-in-the-future, token-carrier=cookie)
+Clerk: Clock skew detected. This usually means that your system clock is inaccurate. Clerk will attempt to account for the clock skew in development.
+
+To resolve this issue, make sure your system's clock is set to the correct time (e.g. turn off and on automatic time synchronization).
+
+---
+
+JWT issued at date claim (iat) is in the future. Issued at date: Wed, 15 Jul 2026 11:33:01 GMT; Current date: Wed, 15 Jul 2026 11:32:51 GMT; (reason=token-iat-in-the-future, token-carrier=cookie)
+Clerk: Clock skew detected. This usually means that your system clock is inaccurate. Clerk will attempt to account for the clock skew in development.
+
+To resolve this issue, make sure your system's clock is set to the correct time (e.g. turn off and on automatic time synchronization).
+
+---
+
+JWT issued at date claim (iat) is in the future. Issued at date: Wed, 15 Jul 2026 11:33:02 GMT; Current date: Wed, 15 Jul 2026 11:32:52 GMT; (reason=token-iat-in-the-future, token-carrier=cookie)
+Clerk: Refreshing the session token resulted in an infinite redirect loop. This usually means that your Clerk instance keys do not match - make sure to copy the correct publishable and secret keys from the Clerk dashboard.
+ GET / 200 in 526ms (next.js: 23ms, proxy.ts: 31ms, application-code: 472ms)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://superb-impala-83.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:12:6133)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://superb-impala-83.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:12:6133)
